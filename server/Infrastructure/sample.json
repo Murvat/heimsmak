@@ -1,0 +1,166 @@
+{
+  "districts": [
+    "Śródmieście",
+    "Mokotów",
+    "Praga-Północ",
+    "Wola",
+    "Żoliborz",
+    "Ursynów",
+    "Bemowo",
+    "Białołęka",
+    "Bielany",
+    "Ochota",
+    "Praga-Południe",
+    "Rembertów",
+    "Targówek",
+    "Ursus",
+    "Wawer",
+    "Wesoła",
+    "Wilanów",
+    "Włochy"
+  ],
+  "categories": [
+    "Main dishes",
+    "Baked goods",
+    "Desserts",
+    "Plant-based"
+  ],
+  "cooks": [
+    {
+      "id": "sample-ania",
+      "name": "Ania K.",
+      "district": "Mokotów",
+      "role": "cook",
+      "sample": true
+    },
+    {
+      "id": "sample-magda",
+      "name": "Magda W.",
+      "district": "Śródmieście",
+      "role": "cook",
+      "sample": true
+    },
+    {
+      "id": "sample-piotr",
+      "name": "Piotr N.",
+      "district": "Praga-Północ",
+      "role": "cook",
+      "sample": true
+    },
+    {
+      "id": "sample-zosia",
+      "name": "Zosia K.",
+      "district": "Żoliborz",
+      "role": "cook",
+      "sample": true
+    },
+    {
+      "id": "sample-ola",
+      "name": "Ola M.",
+      "district": "Wola",
+      "role": "cook",
+      "sample": true
+    },
+    {
+      "id": "sample-kasia",
+      "name": "Kasia P.",
+      "district": "Ursynów",
+      "role": "cook",
+      "sample": true
+    }
+  ],
+  "dishes": [
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000001",
+      "cookId": "sample-ania",
+      "name": "Homemade pierogi ruskie",
+      "category": "Main dishes",
+      "price": 2800,
+      "description": "Hand-folded dumplings filled with potato, farmer’s cheese and caramelized onion. Served with sour cream and fresh dill.",
+      "allergens": "Wheat, milk, eggs",
+      "badge": "Bestseller",
+      "image": "pierogi",
+      "created": "2026-01-01T00:00:06.000Z"
+    },
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000002",
+      "cookId": "sample-magda",
+      "name": "Thai coconut chicken curry",
+      "category": "Main dishes",
+      "price": 3600,
+      "description": "Creamy coconut curry with chicken, fragrant Thai basil and jasmine rice. Mellow heat with fresh lime on the side.",
+      "allergens": "Fish, soy",
+      "badge": "",
+      "image": "curry",
+      "created": "2026-01-01T00:00:05.000Z"
+    },
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000003",
+      "cookId": "sample-piotr",
+      "name": "Rosemary & tomato focaccia",
+      "category": "Baked goods",
+      "price": 2400,
+      "description": "Slow-fermented focaccia with cherry tomatoes, rosemary, olive oil and flaky sea salt. One portion is a generous quarter tray.",
+      "allergens": "Wheat",
+      "badge": "Vegetarian",
+      "image": "focaccia",
+      "created": "2026-01-01T00:00:04.000Z"
+    },
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000004",
+      "cookId": "sample-zosia",
+      "name": "Polish cheesecake & berries",
+      "category": "Desserts",
+      "price": 2200,
+      "description": "A creamy slice of traditional sernik with a spoonful of homemade raspberry compote.",
+      "allergens": "Wheat, eggs, milk",
+      "badge": "",
+      "image": "cheesecake",
+      "created": "2026-01-01T00:00:03.000Z"
+    },
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000005",
+      "cookId": "sample-ola",
+      "name": "Roasted harvest grain bowl",
+      "category": "Plant-based",
+      "price": 3200,
+      "description": "Roasted squash, chickpeas, radishes and seasonal greens over quinoa with lemon dressing.",
+      "allergens": "See cook for cross-contact information",
+      "badge": "Vegan",
+      "image": "salad",
+      "created": "2026-01-01T00:00:02.000Z"
+    },
+    {
+      "id": "cd5fb44e-50bd-4ecc-a420-000000000006",
+      "cookId": "sample-kasia",
+      "name": "Small-batch plum preserves",
+      "category": "Plant-based",
+      "price": 1900,
+      "description": "Warsaw kitchen plum preserves, slow cooked and lightly sweetened. One 250 ml jar.",
+      "allergens": "See cook for cross-contact information",
+      "badge": "Vegan",
+      "image": "preserves",
+      "created": "2026-01-01T00:00:01.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb344b9f-dd22-4ac9-b30d-000000000001",
+      "cookId": "sample-piotr",
+      "kind": "Food",
+      "title": "Fresh focaccia out of the oven",
+      "body": "Today’s tomato and rosemary focaccia is ready for pickup in Praga-Północ.",
+      "image": "focaccia",
+      "created": "2026-01-01T10:00:00Z"
+    },
+    {
+      "id": "fb344b9f-dd22-4ac9-b30d-000000000002",
+      "cookId": "sample-ania",
+      "kind": "Equipment",
+      "title": "Stand mixer available to borrow",
+      "body": "My stand mixer is free this weekend in Mokotów. Message me to arrange pickup.",
+      "image": "",
+      "created": "2026-01-01T09:00:00Z"
+    }
+  ]
+}

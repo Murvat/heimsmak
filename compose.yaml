@@ -1,0 +1,44 @@
+name: goodhood
+x-api: &api
+  build: ./server
+  environment: &api-env
+    ASPNETCORE_ENVIRONMENT: Development
+    ConnectionStrings__Goodhood: Host=db;Database=goodhood;Username=goodhood;Password=goodhood-local
+    Demo__Enabled: ${DEMO_ENABLED:-true}
+    Identity__Authority: ${IDENTITY_AUTHORITY:-}
+    Identity__Audience: ${IDENTITY_AUDIENCE:-}
+    Identity__Scope: ${IDENTITY_SCOPE:-}
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: goodhood
+      POSTGRES_USER: goodhood
+      POSTGRES_PASSWORD: goodhood-local
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U goodhood -d goodhood]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+    volumes:
+      - pg:/var/lib/postgresql/data
+  migrate:
+    <<: *api
+    command: [--migrate]
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    <<: *api
+    environment:
+      <<: *api-env
+      Stripe__SecretKey: ${STRIPE_SECRET_KEY:-}
+      Stripe__WebhookSecret: ${STRIPE_WEBHOOK_SECRET:-}
+      Stripe__PublicOrigin: ${STRIPE_PUBLIC_ORIGIN:-}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - ${API_BIND:-127.0.0.1}:${API_PORT:-8080}:8080
+volumes:
+  pg:
